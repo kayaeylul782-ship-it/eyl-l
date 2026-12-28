@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim | Eylül Kaya</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">🌸 Eylül Kaya</a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Menüyü aç"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="certificates.html">Sertifikalarım</a></li>
+          <li><a href="contact.html" class="active">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">İletişim</h1>
+      <p class="subtitle">
+        Bir şey sormak ya da merhaba demek istersen formu doldurabilirsin 💌
+      </p>
+
+      <form id="contactForm" class="card form" novalidate>
+        <label for="fullName">Ad Soyad</label>
+        <input type="text" id="fullName" placeholder="Adın ve soyadın" />
+        <label for="email">E-posta</label>
+        <input type="email" id="email" placeholder="ornek@mail.com" />
+        <label for="subject">Konu</label>
+        <input type="text" id="subject" placeholder="Ne hakkında?" />
+        <label for="message">Mesaj</label>
+        <textarea
+          id="message"
+          rows="5"
+          placeholder="Mesajını buraya yaz"
+        ></textarea>
+        <button type="submit" class="btn">Gönder</button>
+        <p id="formFeedback" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p>Eylül Kaya</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

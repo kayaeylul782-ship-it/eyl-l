@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projelerim | Eylül Kaya</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">🌸 Eylül Kaya</a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Menüyü aç"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html" class="active">Projelerim</a></li>
+          <li><a href="certificates.html">Sertifikalarım</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1 class="page-title">Projelerim</h1>
+      <p class="subtitle">Öğrenirken yaptığım küçük çalışmalar.</p>
+
+      <section class="grid">
+        <article class="card project">
+          <img src="images/not-uygulamasi.svg" alt="Not uygulaması çizimi" />
+          <h2>📝 Not Defteri Uygulaması</h2>
+          <p>
+            Not ekleme, listeleme ve silme yapılabilen basit bir Android
+            uygulaması. Notlar SQLite veritabanında saklanıyor.
+          </p>
+          <ul class="tags">
+            <li>Kotlin</li>
+            <li>Android Studio</li>
+            <li>SQLite</li>
+          </ul>
+        </article>
+        <article class="card project">
+          <img
+            src="images/ag-projesi.svg"
+            alt="Router ve bilgisayarlardan oluşan ağ çizimi"
+          />
+          <h2>🌐 Router Yapılandırma Çalışması</h2>
+          <p>
+            Cisco Packet Tracer üzerinde iki ağı router ile birbirine bağladım.
+            IP adreslerini verip statik yönlendirme ve ping testi yaptım.
+          </p>
+          <ul class="tags">
+            <li>Packet Tracer</li>
+            <li>Router</li>
+            <li>Statik Route</li>
+          </ul>
+        </article>
+        <article class="card project">
+          <img src="images/portfolyo.svg" alt="Web sitesi penceresi çizimi" />
+          <h2>🌸 Kişisel Web Sitem</h2>
+          <p>
+            Şu an gezdiğin site. Hazır şablon kullanmadan HTML, CSS ve biraz
+            JavaScript ile hazırlandı.
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Eylül Kaya</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
