@@ -23,8 +23,8 @@ const certificates = [
     name: "Cisco Bilgisayar Ağları Kursu",
     org: "Cisco",
     year: "2026",
-    description: "Bilgisayar Ağları kapsamında kurs içersinde rozetler alındı.",
-    
+    description: "Eğitim içersinden rozetler alarak bitirdim.",
+    link: "",
   },
 ];
 
